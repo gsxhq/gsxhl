@@ -1,5 +1,7 @@
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
+github.com/gsxhq/tree-sitter-gsx v0.0.0-20260730134440-674e308fc7f1 h1:SBSiUkzAEsc/edlqp48Oam2xPJJlL0GHidtZgy5EtTg=
+github.com/gsxhq/tree-sitter-gsx v0.0.0-20260730134440-674e308fc7f1/go.mod h1:qSbwbMW75hrBcLVztfk3jty07Y3XLTCJEQikdFGDJbI=
 github.com/jackielii/go-tree-sitter-highlight v0.1.0 h1:Xh6K1YuFRX8Ap5zrspyZ0CV5pyCCoG40L0QcyQ5kKwg=
 github.com/jackielii/go-tree-sitter-highlight v0.1.0/go.mod h1:5rIk+j40yfATjPLvbLmJDVdwMs05AjOqTuQ2bAcahyM=
 github.com/mattn/go-pointer v0.0.1 h1:n+XhsuGeVO6MEAp7xyEukFINEa+Quek5psIR/ylA6o0=
